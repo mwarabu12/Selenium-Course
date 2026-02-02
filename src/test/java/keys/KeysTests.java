@@ -17,7 +17,7 @@ public class KeysTests extends BaseTests {
 
     @Test
     public void testPi(){
-        var keypage = homePage.clickKeyPresses();
-        keypage.enterpI();
+        var keyPage = homePage.clickKeyPresses();
+        keyPage.enterpI();
     }
 }

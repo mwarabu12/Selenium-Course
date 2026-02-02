@@ -27,7 +27,7 @@ public class HomePage {
     }
 
     public KeyPressesPage clickKeyPresses(){
-        clickLink("Key Presses");
+        driver.findElement(By.cssSelector("a[href='/key_presses']")).click();
         return new KeyPressesPage(driver);
     }
 
@@ -44,6 +44,21 @@ public class HomePage {
     public DynamicLoadingPage clickDynamicLoading(){
         clickLink("Dynamic Loading");
         return new DynamicLoadingPage(driver);
+    }
+
+    public LargeAndDeepDomPage clickLargeAndDeepDom(){
+        clickLink("Large & Deep DOM");
+        return new LargeAndDeepDomPage(driver);
+    }
+
+    public InfiniteScrollPage clickInfiniteScroll(){
+        clickLink("Infinite Scroll");
+        return new InfiniteScrollPage(driver);
+    }
+
+    public MultipleWindowsPage clickMultipleWindows(){
+        clickLink("Multiple Windows");
+        return new MultipleWindowsPage(driver);
     }
 
     private void clickLink(String linkText) {
